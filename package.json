@@ -1,0 +1,41 @@
+{
+  "name": "fairmailer",
+  "version": "0.3.0",
+  "private": false,
+  "description": "Official Node.js and TypeScript SDK for the FairMailer transactional email API.",
+  "license": "MIT",
+  "homepage": "https://fairmailer.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fairmailer/fairmailer-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fairmailer/fairmailer-node/issues"
+  },
+  "keywords": [
+    "fairmailer",
+    "email",
+    "email-api",
+    "transactional-email",
+    "sdk",
+    "typescript"
+  ],
+  "main": "./index.cjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.cjs",
+    "index.mjs",
+    "index.d.ts",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  }
+}
