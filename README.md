@@ -91,7 +91,7 @@ Each recipient counts toward the monthly allowance, including CC and BCC. Sends 
 
 | API plan | Monthly price (USD) | Monthly recipients | Delivery logs |
 | --- | ---: | ---: | ---: |
-| Free | $0 for 60 days from signup | 3,000 (up to 100/day) | 1 day |
+| Free | $0 for 60 days from signup | 300 (up to 10/day) | 1 day |
 | Starter | $15 | 50,000 | 7 days |
 | Growth | $39 | 150,000 | 14 days |
 | Scale | $89 | 300,000 | 30 days |
